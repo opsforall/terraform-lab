@@ -16,7 +16,7 @@ az login --use-device-code
 
 ## Ce qui ne va jamais dans Git
 
-Le state de Terraform (`*.tfstate`), les plans et les mots de passe. Le `.gitignore` les exclut déjà.
+Le state de Terraform (`*.tfstate`), les plans et les mots de passe. Le `.gitignore` exclut le state, les plans et `secrets.tfvars`. `terraform.tfvars` est envoyé dans Git : n'y mettez jamais de mot de passe.
 
 ## Quota
 
