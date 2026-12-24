@@ -1,0 +1,23 @@
+# Terraform : jamais dans Git, le state peut contenir des mots de passe
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Valeurs secrètes
+secrets.tfvars
+*.auto.tfvars
+.env
+
+# .NET
+bin/
+obj/
+publish/
+*.zip
