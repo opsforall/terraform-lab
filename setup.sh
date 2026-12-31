@@ -8,7 +8,7 @@ fi
 _formation_azure_setup() {
     local nom=${1-} sub region config="$HOME/.formation-azure" tmp
     if [[ $# != 1 || ! $nom =~ ^[a-z][a-z0-9]{0,14}$ ]]; then
-        echo "Utilisez votre identifiant, par exemple source setup.sh raihane4821" >&2
+        echo "Utilisez votre identifiant, par exemple source setup.sh raihane" >&2
         return 1
     fi
     if ! sub=$(az account show --query id -o tsv) || [[ -z $sub ]]; then

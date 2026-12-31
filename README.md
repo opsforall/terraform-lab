@@ -14,10 +14,10 @@ Contenu : Azure CLI, Terraform, .NET 10, kubectl, Helm, GitHub CLI. Le dossier `
 az login --use-device-code
 ```
 
-4. À la racine du dépôt, remplacez `raihane4821` par votre identifiant de formation. Le groupe `rg-<nom>-tf` doit déjà exister.
+4. À la racine du dépôt, remplacez `raihane` par votre identifiant de formation. Le groupe `rg-<nom>-tf` doit déjà exister.
 
 ```bash
-source setup.sh raihane4821
+source setup.sh raihane
 mkdir -p infra
 cd infra
 ```
